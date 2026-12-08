@@ -360,6 +360,7 @@ Table of Contents:
 - [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) (31374 TypeScript) - TencentDB Agent Memory provides a local, 4-tier progressive pipeline for AI agent long-term memory, enhancing performance and reducing token usage without external API dependencies.
 - [titanwings/distilly](https://github.com/titanwings/distilly) (27044 Python) - A meta-skill that distills messages, documents, interviews and public sources about a person into a source-grounded Person Profile, packaged as an Agent Skill for coding agents and chat bots.
 - [transitive-bullshit/agentic](https://github.com/transitive-bullshit/agentic) (18074 TypeScript) - Agentic is a versatile AI agent standard library that integrates with any large language model and TypeScript AI SDK, providing a comprehensive set of AI functions and tools for building intelligent applications.
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) (TypeScript) - MIT-licensed MCP servers (keyless hosted docs + Ed25519-signed prepaid spend), OpenAPI 3.0.3, and Agent Skill giving autonomous agents spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
 
 ### AI Agent Orchestration
 
